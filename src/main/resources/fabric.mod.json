@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "coreloom",
+  "version": "${version}",
+  "name": "Coreloom",
+  "description": "Allocation-free entity, block-entity and particle culling, far-mob AI throttling and memory tuning for Fabric. Steps aside automatically when Sodium, Lithium, EntityCulling or FerriteCore already cover a feature.",
+  "authors": [
+    "pasha_dev"
+  ],
+  "contact": {},
+  "license": "LGPL-3.0",
+  "icon": "assets/coreloom/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "net.coreloom.Coreloom"
+    ],
+    "client": [
+      "net.coreloom.CoreloomClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "coreloom.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

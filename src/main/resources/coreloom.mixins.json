@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.coreloom.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "coreloom-refmap.json",
+  "client": [
+    "client.EntityRenderDispatcherMixin",
+    "client.MinecraftClientMixin",
+    "client.BlockEntityRenderDispatcherMixin",
+    "client.ParticleManagerMixin",
+    "client.ParticleMixin",
+    "client.ParticleAccessor",
+    "client.FrustumAccessor",
+    "client.WorldRendererMixin",
+    "memory.IdentifierMixin",
+    "memory.NbtCompoundMixin",
+    "memory.NbtStringMixin",
+    "world.MobEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
