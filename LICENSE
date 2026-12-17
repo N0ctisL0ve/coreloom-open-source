@@ -1,10 +1,12 @@
-Coreloom is free software: you can redistribute it and/or modify it under the terms
-of the GNU Lesser General Public License as published by the Free Software Foundation,
-either version 3 of the License, or (at your option) any later version.
-
-Coreloom is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY;
-without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
-See the GNU Lesser General Public License for more details.
-
-You should have received a copy of the GNU Lesser General Public License along with
-Coreloom. If not, see <https://www.gnu.org/licenses/lgpl-3.0.html>.
+Coreloom License
+Copyright (c) 2026 N0ctisLol (N0ctisL0ve)
+You are free to view, study, and modify the source code of Coreloom ("the Mod") for personal use or to create derivative mods, subject to the following terms:
+1. No Re-uploads
+Do not re-upload, mirror, or redistribute the unmodified Mod (or builds with trivial changes) under your own name or brand on Modrinth, CurseForge, GitHub, or any other site.
+2. Forks and Derivatives
+You may fork this repository and publish substantially modified versions. If you release a derivative mod, you must credit N0ctisLol as the original author and link back to the original repository.
+3. Modpacks
+You are free to include the official compiled mod in public or private modpacks, provided you do not claim authorship and link to the official Modrinth or GitHub page where applicable.
+4. License Notice
+Include this copyright and license notice in all copies or substantial parts of the Mod's source code.
+THE MOD IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. THE AUTHOR IS NOT LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS MOD.
