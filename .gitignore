@@ -6,4 +6,4 @@ run/
 *.iml
 *.log
 README.md
-push_github.bat
+*.bat
